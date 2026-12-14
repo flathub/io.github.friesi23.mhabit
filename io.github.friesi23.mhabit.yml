@@ -74,8 +74,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/FriesI23/mhabit.git
-        tag: v1.27.25+214
-        commit: bbaad4d3f8380e0fc7d8d74cd1fdbde803338569
+        tag: v1.27.27+216
+        commit: 4fa1ec3bd5cf8bd9a6f9363fc72fea1d2543754b
         disable-submodules: true
       - type: file
         path: scripts/install-linux-bundle.sh
